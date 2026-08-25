@@ -1,4 +1,4 @@
-const CACHE_NAME = 'gmtv-quotation-ios-v1'
+const CACHE_NAME = 'gmtv-quotation-mobile-v2'
 const BASE = '/gmtv-project-quotation/'
 const APP_SHELL = [
   BASE,
@@ -9,7 +9,8 @@ const APP_SHELL = [
   BASE + 'icons/icon-512.png',
   BASE + 'assets/brand-patch.js',
   BASE + 'assets/brand-patch.css',
-  BASE + 'pwa-install.js'
+  BASE + 'pwa-install.js',
+  BASE + 'mobile-viewport-fix.js'
 ]
 
 self.addEventListener('install', (event) => {
