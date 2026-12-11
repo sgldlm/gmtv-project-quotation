@@ -1,8 +1,10 @@
-const CACHE_NAME = 'gmtv-quotation-mobile-v2'
+const CACHE_NAME = 'gmtv-quotation-unit-price-20261211'
 const BASE = '/gmtv-project-quotation/'
 const APP_SHELL = [
   BASE,
   BASE + 'index.html',
+  BASE + 'assets/index-unit-price-20261211.js',
+  BASE + 'assets/price-editor.css',
   BASE + 'manifest.webmanifest',
   BASE + 'apple-touch-icon.png',
   BASE + 'icons/icon-192.png',
